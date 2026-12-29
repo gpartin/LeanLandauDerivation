@@ -33,23 +33,27 @@ not evidence that no other formalization exists.
    the sound speed, and that the infimum as wave number tends to zero equals
    the sound speed. This is an infimum across a jointly prepared family.
 4. Transfer the statement to actual finite-grid first-variation modes in
-   the correct order of quantifiers: fix wave number first, then refine.
+   the correct order of quantifiers: fix the resolved wave number first,
+   then enlarge the box while jointly preparing the background.
    Prove a diagonal witness if needed; do not claim uniformity over all
    wave numbers without a separate bound.
-5. Red team the physical bridge. Before claiming a medium's Landau critical
-   speed, prove that the wave-number spectrum is realized on one common live
-   background. Then derive source-wave energy and momentum exchange from the
-   same action for any moving-source or superfluidity claim.
+5. Red team the common-background bridge. Prove directly on the action's
+   fixed critical occupied background that exact live modes exist at
+   arbitrarily small positive rates and centered-time phase speeds. Derive
+   the zero greatest lower bound for this native axis branch and the
+   moving-phase witness for every positive speed. Keep the positive
+   jointly prepared family result separate.
 6. Audit axioms, source pins, units, common-history use and LeanPool
    significance. Port downstream only if the actual proved headline and
    qualifying source meet its bar. A successful local build alone is not a
    LeanPool submission gate.
 
-The native cubes store Ψ and χ. An internal receiver reads the one-step
-phase and neighboring spatial phase difference on the occupied carrier.
-The limiting continuum object is the measured dispersion curve and its
-phase-speed infimum. The clock and ruler are those of the Bogoliubov
-preparation; no SI scale or literal physical fluid has been identified.
+The native cubes store Ψ and χ. The readout compares the centered-time
+phase with a wave-number measured in lattice-coordinate units. It is a
+native spectral diagnostic; an inhabitant-built clock and ruler and an SI
+calibration have not been derived. The continuum object is the prepared
+family's dispersion curve. The fixed critical-medium theorem instead
+establishes a zero axis-branch spectral infimum on one exact history.
 
 ## Red-team boundary
 
@@ -82,6 +86,27 @@ speed above the action-derived slow long-wave speed, sufficiently large
 periodic grids carry an exact live Ψ–χ mode whose moving phase rate is
 negative. This is a rigorous upper obstruction on that background. It does
 not supply the lower bound across every mode or prove energy emission.
+
+`CriticalMedium` tests a second fixed, action-admissible occupied background
+at the radial-restoring threshold `criticalDensity 0`. The exact acoustic
+determinant is positive at zero temporal rate for any positive axis symbol
+and negative at zero symbol for any small positive rate. Lean uses these
+signs, continuity, the native determinant identity and the nonsingular
+mode construction to prove exact live Ψ–χ modes at arbitrarily small
+positive rates. It then transfers the result through the actual centered
+phase readout: the native phase-speed set of this fixed axis branch has
+greatest lower bound **zero**, and every positive receiver speed has a
+negative-phase witness. No coefficient or speed was chosen to force zero.
+The wavelength grows as the periodic box grows at fixed native lattice
+spacing. This is an unbounded-box result, not a fixed-physical-scale `h → 0`
+continuum theorem; an individual finite box can have a positive minimum.
+
+The fixed critical background is marginal in its radial restoring block.
+The theorem is a first-variation spectral result on one exact occupied
+history. It does not establish stability of that history against all
+nonlinear perturbations. It also does not derive a physical moving source
+or energy emission. The earlier positive prepared-family threshold cannot
+be promoted to a universal Landau velocity for the framework.
 
 A numerical diagnostic on the fixed occupied background `|χ|²=144` found
 its slow branch's phase speed decreases from about 0.622 near zero pitch to
