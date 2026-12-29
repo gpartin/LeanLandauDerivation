@@ -1,0 +1,107 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,xcolor,graphicx,hyperref}
+\definecolor{labblue}{HTML}{214761}
+\definecolor{labteal}{HTML}{2D6F73}
+\hypersetup{colorlinks=true,linkcolor=labblue,citecolor=labteal,urlcolor=labteal}
+\setlength{\emergencystretch}{4em}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\draft}{\begin{center}\color{labteal}\fbox{\textbf{PREPRINT --- Owner proof verified; not peer reviewed}}\end{center}}
+
+\hypersetup{pdftitle={Positive and Zero Landau-Type Spectral Thresholds in a Reciprocal Cubic Lattice},pdfauthor={Greg D. Partin}}
+\title{\textbf{Positive and Zero Landau-Type Spectral Thresholds in a Reciprocal Cubic Lattice}\\[4pt]\large A resolved preparation family and a fixed critical medium distinguished in Lean 4}
+\author{Greg D. Partin\\Emergent Physics Lab, Los Angeles, California, USA\\
+\href{https://orcid.org/0009-0004-0327-6528}{ORCID 0009-0004-0327-6528}}
+\date{December 29, 2026}
+\begin{document}
+\maketitle
+\draft
+\begin{abstract}
+The spectral phase-speed criterion associated with Landau is examined in an occupied reciprocal cubic two-field lattice. A jointly prepared near-threshold family has a positive limiting phase-speed infimum and a moving-receiver sign criterion. For every fixed positive resolved wave number, actual live first-variation modes converge to the resolved speed. The preparation is not one fixed native background: two distinct resolved wave numbers require distinct occupied densities at every finite grid. On a separate fixed critical occupied background, exact positive-frequency axial modes have arbitrarily small native phase speed in the large-box limit, with zero a greatest lower bound, and any positive receiver speed admits a mode of negative shifted phase rate. A further fixed-seed acoustic branch provides a one-sided superacoustic witness. The fixed critical result is spectral, not a continuum refinement, drag or emission theorem, experimental superfluid result, or SI-calibrated threshold. The exact public owner proof verification passed; no LeanPool submission or peer review is claimed.
+\end{abstract}
+\noindent\textbf{Keywords:} Landau criterion; acoustic waves; phase-speed infimum; critical medium; native first variation; Lean 4.
+\section{Native model and scope}
+We use the unchanged reciprocal two-field cubic lattice action, with $\Psi_i,\chi_i\in\C^3$, six face neighbors of weight 2 and twelve edge neighbors of weight 1. For the set $D$ of these 18 nonzero offsets, write
+\begin{align*}
+(\mathcal L f)_i&=\sum_{v\in D}w_v(f_i-f_{i+v}),&
+\rho_{\Psi,i}&=\norm{\Psi_i}^2,\quad \rho_{\chi,i}=\norm{\chi_i}^2,\\
+W_i&=\chi_i\times\Psi_i,&G_i&=(\mathcal L W)_i,\quad H_i=(\mathcal L\chi)_i .
+\end{align*}
+In native units, with vacuum magnitude 19 and equal kinetic weights, the accelerations are
+\begin{align*}
+ A_{\Psi,i}&=-(\rho_{\Psi,i}+\rho_{\chi,i})\Psi_i
+ -\frac{2}{19^2}G_i\times\overline{\chi_i},\\
+ A_{\chi,i}&=-\left[\rho_{\Psi,i}+\frac{3(\rho_{\chi,i}-361)^5}{19^8}\right]\chi_i
+ -\frac{2}{19^2}\overline{\Psi_i}\times G_i-2H_i.
+\end{align*}
+The centered native update is $q_{n+2}=2q_{n+1}-q_n+h^2 A(q_{n+1})$ for either field. Each result below works in its own explicitly prepared sector of this update, not in arbitrary solutions of the nonlinear action. The formalization is a calculation inside a proposed model; no empirical validation of the model follows.
+
+\section{Positive threshold of the resolved family}
+The Bogoliubov provider supplies positive native coefficients $a=\texttt{soundSpeedSq}>0$ and $b=\texttt{dispersionCoefficient}>0$ and an explicitly resolved near-threshold occupied family. For a fixed positive resolved wave number $\xi$, the corresponding limiting squared frequency and speed are
+\[
+ \Omega(\xi)^2=a\xi^2+b\xi^4,\qquad
+ V(\xi)=\frac{\Omega(\xi)}{\xi}=\sqrt{a+b\xi^2}.
+\]
+Theorems \code{resolved\_frequency\_factor} and \code{resolved\_speed\_formula} give the exact factorization and positive-root formula. Then $V(\xi)>\sqrt a$ for each $\xi>0$, and $V(\xi)\to\sqrt a$ as $\xi\downarrow0$. Thus \code{critical\_speed\_is\_glb} proves
+\[
+ \bigl[\forall\xi>0,\ \ell\le V(\xi)\bigr]\iff \ell\le c_*=\sqrt a,
+ \quad c_*>0 .
+\]
+This is a phase-speed infimum of the resolved family, not a lower bound on all waves of one medium.
+
+For each fixed $\xi>0$, the native speed at box index $n$ is the actual centered-step phase frequency on the prepared history divided by $\xi$. The theorem \code{live\_native\_speed\_limit} certifies exact live two-field first-variation witnesses in periodic geometry of size $n+3$ for all sufficiently large $n$, on the provider's occupied density $\texttt{waveDensity}(\xi,n)$ and selected slope. Their resolved speed converges to $V(\xi)$. In particular one can first choose a sufficiently small positive resolved $\xi$ and then increase $n$ to approach $c_*$ from above. This order of quantifiers is part of the theorem.
+
+\section{Moving-receiver phase}
+The resolved phase $\xi x-\Omega(\xi)t$ evaluated along $x=vt$ is $-[\Omega(\xi)-v\xi]t$. The exact receiver rate therefore factors as
+\[
+ \omega_{\rm rec}(v,\xi)=\xi[V(\xi)-v].
+\]
+For any $v\le c_*$ every strictly positive resolved wave number gives a positive receiver frequency. For $v>c_*$ there exists a strictly positive resolved wave number with negative receiver frequency. The corresponding eventual native exact-wave sign statements follow from \code{native\_receiver\_positive\_below} and \code{native\_receiver\_negative\_above}. The sign is a coordinate readout of the same phase, not a new force or interaction.
+
+\section{Why a common background matters}
+The distinct-preparations theorem, \code{distinct\_native\_preparations}, establishes for every finite grid index $n$ that
+\[
+ \texttt{waveDensity}(1,n)<\texttt{waveDensity}(2,n).
+\]
+Thus the two resolved wave numbers already do not share the same occupied native density. The positive family infimum cannot be read as the spectrum of a single fixed live native medium. This is a formal obstruction to that inference, rather than a failure of the resolved dispersion theorem.
+
+\section{A zero threshold on one fixed critical medium}
+Now fix the action-admissible critical occupied density $\texttt{criticalDensity}(0)$ from the provider. The argument $0$ here selects the critical preparation parameter; it is not a zero-density assertion. In the axial native branch let $p_n>0$ be the fundamental periodic pitch and $k_n$ its native lattice symbol. On this background, the acoustic determinant is strictly positive at positive spatial symbol and zero time rate, and strictly negative at zero spatial symbol for small positive time-rate variable $s$ below the regulator stiffness. Continuity provides arbitrarily small positive determinant roots on sufficiently large boxes; the proof lifts these roots to actual live first-variation witnesses, not merely roots of a fitted scalar polynomial.
+
+Write $\omega_n(s)=\texttt{measuredFrequency}(k_n,s)$ for the positive-frequency centered-step phase readout. The theorem
+\code{critical\_live\_modes\_arbitrarily\_slow\_speed} establishes that for every $v>0$, eventually for all sufficiently large $n$, an exact positive-frequency live mode exists with
+\[
+ 0\le\omega_n(s)/p_n<v.
+\]
+The theorem \code{critical\_native\_speed\_glb} proves zero is the greatest lower bound of the set of these axis-branch native speeds. The characterization holds for any extension of that speed set with only nonnegative speeds; it does not certify positivity of a previously unaudited full spectrum. Moreover for every positive receiver speed $v$, the theorem \code{critical\_any\_positive\_receiver\_negative} obtains an exact live mode on sufficiently large boxes for which
+\[
+ \omega_n(s)-vp_n<0 .
+\]
+The limit here uses increasing box size with fixed native lattice spacing and fixed occupied critical background, not spatial continuum refinement.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.96\linewidth]{Landau-illustration.png}
+\caption{Symbolic comparison of the two formally established thresholds. The resolved family necessarily changes native preparation with wave number; its dimensionless normalized speed curve follows the exact positive formula. The fixed critical medium has arbitrarily slow native axis modes on sufficiently large boxes. The arrows denote certified existence, not measured speeds or numerical trajectories.}
+\end{figure}
+\section{The fixed occupied seed and the remaining physics}
+On the separate fixed occupied seed, \code{fixed\_seed\_superacoustic\_witness} provides $s$ in the source's slow acoustic band such that for every $v>\sqrt{6s}$, there are exact live axial modes on sufficiently large boxes satisfying the negative receiver-rate condition. This is a one-sided upper obstruction to a putative critical velocity for that seed, not a full-spectrum equality.
+
+Landau's physical criterion \cite{landau} is commonly phrased using an excitation-energy to momentum ratio. The present result concerns phase and spectral readouts of a particular proposed lattice action. It does not derive energy emission by a moving source, demonstrate drag-free transport, establish full finite-band stability, or identify a physical quantum superfluid. Nor is a wave-built physical ruler/clock calibration to SI units supplied. The positive resolved threshold and the zero fixed-critical threshold are distinct rigorous statements with distinct hypotheses.
+
+\section{Formal source and reproducibility}
+The exact source is \href{https://github.com/gpartin/LeanLandauDerivation/tree/83b269dfb5469a6f4aa5e382cad78e07cacc17d2}{revision 83b269dfb5469a6f4aa5e382cad78e07cacc17d2}. The \href{https://github.com/gpartin/LeanLandauDerivation/actions/runs/52616525369}{owner proof workflow} passed. The modules are \code{SpectralThreshold}, \code{NativeThreshold}, \code{MovingReceiver}, \code{NativeReceiver}, \code{CommonBackground}, \code{FixedBackground} and \code{CriticalMedium}; the pinned provider dependencies and \code{verify.py} specify the build and declaration audit. The proof is owner-verified mathematical evidence in the model. No LeanPool submission or peer review is claimed.
+
+\section*{Declarations}
+AI assistance: ChatGPT and Codex assisted with drafting and formalization. This manuscript and the original illustration are released under CC BY-NC-ND 4.0; the software license is unchanged.
+\begin{thebibliography}{9}
+\bibitem{landau} L. Landau, Theory of the Superfluidity of Helium II, Physical Review 60 (1941), 356. \href{https://doi.org/10.1103/PhysRev.60.356}{doi:10.1103/PhysRev.60.356}.
+\bibitem{native} Greg D. Partin, \href{https://github.com/gpartin/LeanLandauDerivation/tree/83b269dfb5469a6f4aa5e382cad78e07cacc17d2}{LeanLandauDerivation, exact public owner proof revision}, 2026.
+\end{thebibliography}
+\end{document}
