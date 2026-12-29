@@ -31,16 +31,15 @@ not evidence that no other formalization exists.
    positive coefficients, with no fitted critical speed.
 3. Prove that every positive resolved wave number has ratio strictly above
    the sound speed, and that the infimum as wave number tends to zero equals
-   the sound speed. This is Landau's spectral criterion in the measured
-   resolved branch.
+   the sound speed. This is an infimum across a jointly prepared family.
 4. Transfer the statement to actual finite-grid first-variation modes in
    the correct order of quantifiers: fix wave number first, then refine.
    Prove a diagonal witness if needed; do not claim uniformity over all
    wave numbers without a separate bound.
-5. Red team the physical bridge. To claim a moving-source threshold or
-   superfluidity, derive the source-wave energy and momentum exchange from
-   the same action on the same live background. Stop at the spectral claim
-   if this is not available.
+5. Red team the physical bridge. Before claiming a medium's Landau critical
+   speed, prove that the wave-number spectrum is realized on one common live
+   background. Then derive source-wave energy and momentum exchange from the
+   same action for any moving-source or superfluidity claim.
 6. Audit axioms, source pins, units, common-history use and LeanPool
    significance. Port downstream only if the actual proved headline and
    qualifying source meet its bar. A successful local build alone is not a
@@ -58,3 +57,40 @@ The resolved curve gives a spectral Landau threshold for one branch. It
 does not prove a full finite-Brillouin-zone minimum, absence of vortex or
 other decay channels, an impurity coupling, drag-free motion, or quantum
 many-body superfluidity. Those are separate dynamical claims.
+
+## Verified result
+
+`SpectralThreshold` proves the phase-speed formula, strict positive-wave-number
+bound, long-wave limit and greatest-lower-bound characterization. The speed is
+`sqrt(soundSpeedSq)` and no numerical value is supplied as an input.
+`NativeThreshold` transfers the limit to actual live two-field mode witnesses
+with the order fixed wave number, then refinement. It proves the threshold
+can be approached by such native witnesses to any positive tolerance.
+`MovingReceiver` proves the moving phase readout and the spectral sign change
+at the derived speed. `NativeReceiver` gives exact native witnesses with the
+same sign behavior on either side of the threshold.
+
+`CommonBackground.distinct_native_preparations` proves that at any fixed
+finite grid the imported family uses different χ densities for resolved
+wave numbers 1 and 2. This blocks promotion of the family infimum to a
+critical velocity for one native medium. The fixed-background acoustic
+branches must be analyzed across the full axis band before that claim.
+
+`FixedBackground.fixed_seed_superacoustic_witness` repairs one part of this
+gap: on the same occupied background `|χ|²=144`, it proves that for every
+speed above the action-derived slow long-wave speed, sufficiently large
+periodic grids carry an exact live Ψ–χ mode whose moving phase rate is
+negative. This is a rigorous upper obstruction on that background. It does
+not supply the lower bound across every mode or prove energy emission.
+
+A numerical diagnostic on the fixed occupied background `|χ|²=144` found
+its slow branch's phase speed decreases from about 0.622 near zero pitch to
+about 0.447 at pitch 3. This is a screen, not a Lean certificate or a proved
+global minimum. At the critical fixed background the slow speed trends to
+zero at long wavelength in the same screen. Both checks reinforce that the
+jointly prepared family infimum cannot simply be reused for a fixed medium.
+
+The `receiverFrequency` and `nativeReceiverFrequency` definitions are phase
+comparators for a chosen moving observer. They are not a new term in the
+V3.7 action or a proof that a moving obstacle creates excitations. A full
+finite-band spectral statement would require a different, uniform theorem.
