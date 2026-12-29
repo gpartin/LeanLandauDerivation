@@ -1,0 +1,16 @@
+{
+  "id": 25770484,
+  "doi": "10.5281/zenodo.25770484",
+  "title": "Positive and Zero Landau-Type Spectral Thresholds in a Reciprocal Cubic Lattice: A resolved preparation family and a fixed critical medium distinguished in Lean 4",
+  "repo": "LeanLandauDerivation",
+  "files": {
+    "Landau-v1.pdf": "7ac1ae1fd98bc17417e6159c79ffea3f",
+    "Landau-v1.tex": "41e92762e23348e20deae3bd5cc732a1",
+    "Landau-illustration.png": "33a269240bc9d21d15db47e01947ded5"
+  },
+  "url": "https://doi.org/10.5281/zenodo.25770484",
+  "state": "verified_public",
+  "conceptdoi": "10.5281/zenodo.25770483",
+  "license": "cc-by-nc-nd-4.0",
+  "version": "1.0"
+}

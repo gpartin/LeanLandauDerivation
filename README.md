@@ -33,3 +33,9 @@ Run `python verify.py` with the pinned dependencies, or in C19Workspace use
 the shared cache preflight and `python verify.py --packages=.lake/package-overrides.json`.
 
 [Support independent mathematical research](https://emergentphysicslab.com/sponsor)
+
+## Research preprint
+
+- [Published preprint v1.0](https://doi.org/10.5281/zenodo.25770484) and [concept DOI](https://doi.org/10.5281/zenodo.25770483).
+- [Manuscript archive](paper/README.md) and [exact owner-verified source](https://github.com/gpartin/LeanLandauDerivation/tree/83b269dfb5469a6f4aa5e382cad78e07cacc17d2).
+- Preprint reports the owner-verified mathematical scope, not LeanPool acceptance, peer review, or experimental confirmation.
