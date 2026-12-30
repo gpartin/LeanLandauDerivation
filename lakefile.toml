@@ -7,9 +7,9 @@ name = "LeanLandauDerivation"
 [[require]]
 name = "C19Core"
 git = "https://github.com/gpartin/C19Core.git"
-rev = "6e13055f085dd4d867eaabdab9ec70e44fb68b7c"
+rev = "0604380407f4bf6806e378802ae226bcc0826383"
 
 [[require]]
 name = "LeanBogoliubovDerivation"
 git = "https://github.com/gpartin/LeanBogoliubovDerivation.git"
-rev = "dd904da315121de49c43925b6cbcb8d12259bda0"
+rev = "0e5b9b86b5a9b23f5c8ae4e85e8b29f0f220e720"
