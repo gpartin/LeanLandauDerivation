@@ -46,6 +46,25 @@ run bare Lake in an owner checkout.
 
 [Support independent mathematical research](https://emergentphysicslab.com/sponsor)
 
+## LeanPool acceptance
+
+[LeanPool PR #1821](https://github.com/LeanPool/lean-pool/pull/1821)
+merged on January 1, 2027. The exact accepted
+[project card](https://github.com/LeanPool/lean-pool/blob/39cdfc714bacb61edaea3b4b3dbfbe9d95c10179/LeanPool/projects/c19-landau.yaml)
+and [challenge/submission](https://github.com/LeanPool/lean-pool/blob/39cdfc714bacb61edaea3b4b3dbfbe9d95c10179/LeanPool/C19Landau/Submission.lean)
+are pinned to merge `39cdfc714bacb61edaea3b4b3dbfbe9d95c10179`.
+The accepted owner-proof source remains
+`d8f582ba22f471fa69d6b9102d0a976672d0904a`.
+
+The main registered result, `C19Landau.critical_native_speed_glb`, gives
+greatest lower bound zero for the native axial phase-speed set on one
+fixed critical occupied medium. The additional
+[`C19Landau.receiver_band_trichotomy`](https://github.com/LeanPool/lean-pool/blob/39cdfc714bacb61edaea3b4b3dbfbe9d95c10179/LeanPool/C19Landau/CrossingInverse.lean)
+requires strictly supercritical receiver speed and positive resolved pitch
+in the prepared family; the reviewer clarified this condition in the card,
+not the proof. It does not identify the family with the fixed critical
+medium or imply physical emission, drag-free flow, or a quantum superfluid.
+
 ## Research preprint
 
 - [Published preprint v1.0](https://doi.org/10.5281/zenodo.25770484) and [concept DOI](https://doi.org/10.5281/zenodo.25770483).

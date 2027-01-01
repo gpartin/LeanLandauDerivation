@@ -68,3 +68,15 @@ all faster receivers for the same mode, but it still concerns first variations
 and not emission or nonlinear orbital stability. The extension reuses the
 exact V3.7 action-derived provider equations and adds no coefficient or
 independent matter law.
+
+## Accepted LeanPool scope
+
+The project was accepted in LeanPool PR #1821 at immutable merge
+`39cdfc714bacb61edaea3b4b3dbfbe9d95c10179`, with the registered challenge
+for `C19Landau.critical_native_speed_glb`. The additional receiver-band
+result `C19Landau.receiver_band_trichotomy` requires `criticalSpeed < v`
+and `0 < ξ`. The reviewer amended only its card caption at
+`5357c33bc4d73f0c47d1a8f682edd13a1160cb72`; all proof modules and exercises
+were unchanged by that repair. The owner source and published preprint
+snapshot remain intact. This acceptance is a formal spectral/phase result,
+not evidence of physical Landau emission or transport.
