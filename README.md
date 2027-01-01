@@ -27,10 +27,20 @@ emission by a moving source, drag-free transport, full finite-band stability,
 or a physical quantum superfluid. Speeds use native lattice coordinates and
 the centered time step; no wave-built SI-scale speed is claimed.
 
+The research extension sharpens the prepared resolved-family result: it derives
+the unique receiver-crossing pitch from the two action-derived dispersion
+coefficients, classifies the full positive-pitch sign bands, and proves that
+exact native live-mode witnesses reproduce either strict sign under
+refinement. On the separate fixed critical background, one live mode per
+sufficiently large box has negative phase rate for every receiver above any
+chosen positive speed floor. These do not turn the prepared family into one
+medium or prove physical drag.
+
 See [stages and claim gates](DERIVATION.md).
 
-Run `python verify.py` with the pinned dependencies, or in C19Workspace use
-the shared cache preflight and `python verify.py --packages=.lake/package-overrides.json`.
+Use the guarded Lean 4.37.0 C19Workspace research preflight with `--build`,
+then the owner `verify.py` under those same exact package overrides. Do not
+run bare Lake in an owner checkout.
 
 [Support independent mathematical research](https://emergentphysicslab.com/sponsor)
 
