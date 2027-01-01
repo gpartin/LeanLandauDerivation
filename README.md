@@ -29,8 +29,10 @@ the centered time step; no wave-built SI-scale speed is claimed.
 
 The research extension sharpens the prepared resolved-family result: it derives
 the unique receiver-crossing pitch from the two action-derived dispersion
-coefficients, classifies the full positive-pitch sign bands, and proves that
-exact native live-mode witnesses reproduce either strict sign under
+coefficients. For each receiver speed strictly above the prepared family's
+critical speed and each positive resolved pitch, the receiver frequency is
+negative below its unique crossing, zero at it, and positive above it.
+Exact native live-mode witnesses reproduce either strict sign under
 refinement. On the separate fixed critical background, one live mode per
 sufficiently large box has negative phase rate for every receiver above any
 chosen positive speed floor. These do not turn the prepared family into one
@@ -49,3 +51,10 @@ run bare Lake in an owner checkout.
 - [Published preprint v1.0](https://doi.org/10.5281/zenodo.25770484) and [concept DOI](https://doi.org/10.5281/zenodo.25770483).
 - [Manuscript archive](paper/README.md) and [exact owner-verified source](https://github.com/gpartin/LeanLandauDerivation/tree/83b269dfb5469a6f4aa5e382cad78e07cacc17d2).
 - Preprint reports the owner-verified mathematical scope, not LeanPool acceptance, peer review, or experimental confirmation.
+
+## License
+
+The Lean software is released under the [MIT License](LICENSE), as stated
+in the existing source headers. The archived manuscript, PDF and original
+illustration remain under their separate
+[CC BY-NC-ND 4.0 license](paper/LICENSE.md).
