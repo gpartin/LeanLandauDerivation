@@ -14,6 +14,13 @@
 - On a second fixed, exact occupied background at the restoring threshold,
   Lean proves exact live first-variation positive-frequency axis modes with arbitrarily
   small native phase speed. Their speed set has greatest lower bound zero.
+- The extended resolved proof establishes strict speed monotonicity, a unique
+  crossing for each supercritical receiver, exact negative/positive sign bands,
+  and convergence of strict native sign witnesses. The crossing is computed
+  from the existing sound and dispersion coefficients; no velocity was fitted.
+- On the fixed critical medium, one eventual live mode is negative for all
+  receiver speeds above a chosen positive floor. This strengthens the prior
+  pointwise receiver statement without changing the background.
 
 ## Critical gap
 
@@ -50,3 +57,14 @@ zero-threshold spectral result is complete for the stated native axis
 branch. Keep physical Landau emission and superfluidity claims open until
 stability, source-transfer and operational readout gates are proved; do not
 port this as physical Landau closure.
+
+## Extension audit
+
+The new crossing theorem applies to the jointly prepared family, so its
+connected sign bands cannot be promoted to a fixed-medium phase diagram.
+The native statements are eventual at each fixed positive resolved pitch,
+not uniform in all pitches. The fixed-critical-band theorem quantifies over
+all faster receivers for the same mode, but it still concerns first variations
+and not emission or nonlinear orbital stability. The extension reuses the
+exact V3.7 action-derived provider equations and adds no coefficient or
+independent matter law.
